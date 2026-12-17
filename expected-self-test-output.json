@@ -1,0 +1,102 @@
+{
+  "bruteActual": [
+    {
+      "H": "2",
+      "cuboid": "75"
+    },
+    {
+      "H": "3",
+      "cuboid": "75"
+    },
+    {
+      "H": "4",
+      "cuboid": "75"
+    },
+    {
+      "H": "5",
+      "cuboid": "21"
+    },
+    {
+      "H": "8",
+      "cuboid": "33"
+    },
+    {
+      "H": "10",
+      "cuboid": "45"
+    },
+    {
+      "H": "15",
+      "cuboid": "45"
+    },
+    {
+      "H": "24",
+      "cuboid": "15"
+    }
+  ],
+  "syntheticNearTie": [
+    {
+      "synthetic": true,
+      "N": 130,
+      "sign": 1,
+      "passes": [
+        {
+          "s": 40,
+          "status": "needs_precision",
+          "cuboid": "27"
+        },
+        {
+          "s": 80,
+          "status": "needs_precision",
+          "cuboid": "27"
+        },
+        {
+          "s": 160,
+          "status": "certified",
+          "cuboid": "27"
+        }
+      ],
+      "first": [
+        "1",
+        "1",
+        "-1"
+      ],
+      "second": [
+        "2",
+        "-2",
+        "1"
+      ]
+    },
+    {
+      "synthetic": true,
+      "N": 130,
+      "sign": -1,
+      "passes": [
+        {
+          "s": 40,
+          "status": "needs_precision",
+          "cuboid": "27"
+        },
+        {
+          "s": 80,
+          "status": "needs_precision",
+          "cuboid": "27"
+        },
+        {
+          "s": 160,
+          "status": "certified",
+          "cuboid": "27"
+        }
+      ],
+      "first": [
+        "2",
+        "-2",
+        "1"
+      ],
+      "second": [
+        "1",
+        "1",
+        "-1"
+      ]
+    }
+  ]
+}
