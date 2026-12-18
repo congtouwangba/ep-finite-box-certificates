@@ -1,0 +1,50 @@
+{
+  "height_power_of_two": 8192,
+  "independent_verifier_matches_tracked_output": true,
+  "machin_cells_and_endpoints_agree": true,
+  "nested_cells_verified": true,
+  "runner_up_H_squared_lower_times_1e40": "4728876618464307376706765978955328750168",
+  "H_squared_maximum_coarse_cell_change": "1/4",
+  "candidate": "U[1]",
+  "precisions": [
+    {
+      "fractional_bits": 24579,
+      "full_box_ambiguous_sign_classes": 1,
+      "candidate_endpoint_signs": [
+        "-",
+        "+"
+      ],
+      "candidate_H_squared_endpoints_times_1e15": [
+        [
+          -15427891071928,
+          -15427891071927
+        ],
+        [
+          136522490163660,
+          136522490163661
+        ]
+      ],
+      "exact_endpoint_numerators_sha256": "1edd76e54f7729324f096a562d2373a93f748a71e820f3f734a03c3d57242a53"
+    },
+    {
+      "fractional_bits": 24580,
+      "full_box_ambiguous_sign_classes": 0,
+      "candidate_endpoint_signs": [
+        "+",
+        "+"
+      ],
+      "candidate_H_squared_endpoints_times_1e15": [
+        [
+          60547299545866,
+          60547299545867
+        ],
+        [
+          136522490163660,
+          136522490163661
+        ]
+      ],
+      "exact_endpoint_numerators_sha256": "b8d775c394f01837f624adae0cdfc0efb6ded9826adb44046fc0f5b96f773672"
+    }
+  ],
+  "first_fractional_bits_for_this_full_box_dyadic_cell_test": 24580
+}

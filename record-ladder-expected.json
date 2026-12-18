@@ -1,0 +1,56 @@
+{
+  "cofactor_bounds": [
+    17,
+    25,
+    9
+  ],
+  "covered_integer_tuples": 33915,
+  "candidate_sign_classes": 39,
+  "records": [
+    {
+      "basis_coordinates": [
+        0,
+        1,
+        0
+      ],
+      "activation_height_over_H_times_1e12": [
+        "1000000000000",
+        "1000000000000"
+      ],
+      "absolute_residual_times_H2_times_1e38": [
+        "11927277618394198425803998999711193290",
+        "11927277618394198425803998999711193291"
+      ]
+    },
+    {
+      "basis_coordinates": [
+        1,
+        3,
+        0
+      ],
+      "activation_height_over_H_times_1e12": [
+        "2621436838689",
+        "2621436838690"
+      ],
+      "absolute_residual_times_H2_times_1e38": [
+        "11506933329460478489655662790419707628",
+        "11506933329460478489655662790419707629"
+      ]
+    },
+    {
+      "basis_coordinates": [
+        1,
+        4,
+        0
+      ],
+      "activation_height_over_H_times_1e12": [
+        "3195302241151",
+        "3195302241152"
+      ],
+      "absolute_residual_times_H2_times_1e38": [
+        "420344288933719936148336209291485661",
+        "420344288933719936148336209291485662"
+      ]
+    }
+  ]
+}
